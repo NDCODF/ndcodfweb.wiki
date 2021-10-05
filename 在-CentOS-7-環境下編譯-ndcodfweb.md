@@ -16,11 +16,11 @@
 
 `unzip NDCODFWEB-V1.7.zip`
 
-`cd NDCODFWEB-V1.7/ndcodfsys`
+`cd ../poco`
 
 `sudo yum localinstall ./*.rpm`
 
-`cd ../poco`
+`cd NDCODFWEB-V1.7/ndcodfsys`
 
 `sudo yum localinstall ./*.rpm`
 
@@ -28,7 +28,7 @@
 
 `sudo yum upgrade -y`
 
-`sudo yum install git yum-utils libpcap libcap-devel poco-devel ccache python36-polib python36-lxml -y`
+`sudo yum install git yum-utils libpcap libcap-devel ccache python36-polib python36-lxml -y`
 
 `sudo yum install libtool gcc-c++ fontconfig-devel cppunit-devel pam-devel rpm-build -y`
 
